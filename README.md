@@ -1,7 +1,7 @@
 
-# ☕ Coffee Sales Analysis Dashboard
+# Coffee Sales Analysis Dashboard
 
-## 📌 Project Overview
+## Project Overview
 
 This project presents an interactive Coffee Sales Dashboard
 created using Microsoft Excel.
@@ -12,7 +12,7 @@ monthly sales trends, country-wise revenue, and top customers.
 It helps understand sales patterns and supports
 data-driven business decisions.
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 
 - Microsoft Excel
 - Pivot Tables
@@ -21,7 +21,7 @@ data-driven business decisions.
 - Data Visualization
 - Data Analysis
 
-## 📊 Dashboard Features
+## Dashboard Features
 
 1. Total Sales Over Time
    - Monthly sales trends from 2019 to 2022.
@@ -41,7 +41,7 @@ data-driven business decisions.
    - Loyalty Card: Yes / No
    - Order Date Timeline
 
-## 📈 Key Insights
+## Key Insights
 
 - The United States has the highest displayed sales.
 - Ireland and the United Kingdom contribute
@@ -50,32 +50,25 @@ data-driven business decisions.
   Arabica, Excelsa, Liberica, and Robusta.
 - The dashboard highlights the top five customers.
 
-## 🖼️ Dashboard Preview
+## Dashboard Preview
 
 ![Coffee Sales Dashboard](CoffeeOrdersDashboard.png)
 
 ## 📁 Project Structure
+Dashboard/
+Dataset/
+Images/
+Documentation/
+README.md
 
-coffee-sales-dashboard-excel/
-│
-├── dashboard/
-│   └── coffee-sales-dashboard.xlsx
-│
-├── images/
-│   └── dashboard-preview.webp
-│
-├── README.md
-└── .gitignore
+## How to Use
 
-## 🚀 How to Use
-
-1. Download the Excel workbook.
-2. Open it using Microsoft Excel.
+1. Download the Coffee Orders Project.xlsx file.
 3. Explore the dashboard.
 4. Use slicers to filter sales data.
 5. Analyze sales trends and customer performance.
 
-## 🎯 Project Objective
+## Project Objective
 
 The objective of this project is to analyze
 coffee sales data and present meaningful
@@ -86,5 +79,5 @@ Excel dashboard.
 
 Rachit Rathore
 
-GitHub: https://github.com/racoo7
-LinkedIn: www.linkedin.com/in/racoo7
+* **GitHub:** [https://github.com/racoo7](https://github.com/racoo7)
+* **LinkedIn:** [www.linkedin.com/in/racoo7](https://www.linkedin.com/in/racoo7/)

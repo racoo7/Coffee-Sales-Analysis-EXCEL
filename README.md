@@ -54,13 +54,14 @@ data-driven business decisions.
 
 ![Coffee Sales Dashboard](CoffeeOrdersDashboard.png)
 
-## 📁 Project Structure
-Dashboard/
-Dataset/
-Images/
-Documentation/
-README.md
+## Project Structure
 
+* **`Coffee Orders Data.xlsx`** — Raw dataset
+* **`Coffee Orders Project.xlsx`** — Excel workbook with Pivot Tables & Dashboard
+* **`CoffeeOrdersDashboard.pdf`** — Exported PDF report of the dashboard
+* **`CoffeeOrdersDashboard.png`** — Dashboard preview image
+* **`README.md`** — Project documentation
+  
 ## How to Use
 
 1. Download the Coffee Orders Project.xlsx file.

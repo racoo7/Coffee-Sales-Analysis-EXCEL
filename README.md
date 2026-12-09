@@ -52,7 +52,7 @@ data-driven business decisions.
 
 ## 🖼️ Dashboard Preview
 
-![Coffee Sales Dashboard](images/CoffeeOrdersDashboard.png)
+![Coffee Sales Dashboard](CoffeeOrdersDashboard.png)
 
 ## 📁 Project Structure
 
